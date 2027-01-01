@@ -1,0 +1,9 @@
+{
+  "name": "@determinationdata/determinationdata-statutory-desk",
+  "version": "0.1.0",
+  "exports": "./mod.ts",
+  "license": "MIT",
+  "tasks": {
+    "demo": "deno run mod.ts"
+  }
+}
